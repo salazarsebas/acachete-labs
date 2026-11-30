@@ -11,10 +11,7 @@
     "check": "bun run lint && bun run typecheck && bun run build"
   },
   "dependencies": {
-    "@gsap/react": "^2.1.2",
     "@vercel/analytics": "^1.6.1",
-    "gsap": "^3.14.2",
-    "motion": "^12.34.3",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"

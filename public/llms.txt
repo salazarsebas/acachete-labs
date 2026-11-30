@@ -1,52 +1,42 @@
 # Acachete Labs
 
-> Acachete Labs is a research-grade software laboratory founded by Sebastián Salazar. We build protocol utilities, real-world asset infrastructure, and AI systems on the Stellar blockchain and beyond.
+> Open-source software laboratory in Cartago, Costa Rica, building infrastructure for blockchain, zero-knowledge cryptography, and AI. Founded in 2025 by Sebastián Salazar.
 
-## About
+All projects are open source. Metrics come from the public repositories (checked 2026-11-30).
 
-Acachete Labs is an independent software laboratory focused on building high-quality, production-grade infrastructure for the Stellar ecosystem and the broader web3/AI space. The lab operates at the intersection of protocol engineering, decentralized finance, real-world asset tokenization, and artificial intelligence.
+## Lab projects
 
-**Founder:** Sebastián Salazar (GitHub: salazarsebas)
-**Website:** https://acachete.xyz
-**Domain focus:** Stellar blockchain, Soroban smart contracts, DeFi, RWA, AI systems
+- [LumenWipe](https://lumenwipe.com): Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO. Every transaction is signed in the browser. Recognition: Stellar Community Fund, Round 44. Source: https://github.com/LumenWipe/lumenwipe
+- [Akkuea](https://github.com/akkuea/akkuea): Real-world asset infrastructure on Stellar: fractional property tokenization, real-estate-collateralized borrowing, and KYC/AML enforced at the contract layer. 370+ forks · 300+ contributors · funded through Drips.
+- [Cougr](https://salazarsebas.github.io/cougr/): An entity-component-system framework for fully on-chain games, with zero-knowledge proof flows, commit-reveal, and account abstraction. 150+ forks · 100+ contributors · 2,100+ crate downloads. Source: https://github.com/salazarsebas/cougr
+- [stellar-zk](https://github.com/stellar-zk/stellar-zk): One CLI for zero-knowledge on Soroban: Groth16, UltraHonk, and RISC Zero on Protocol 25's native BN254 host functions, from circuit compilation to on-chain verification.
+- [stellar-agentgate](https://acachete.mintlify.site): A stellar-cli plugin that lets AI agents invoke Soroban contracts over MCP, with spend caps and method allow-lists enforced by an on-chain policy contract. Recognition: 2nd Place, CLI Plugins for Agents bounty, Stellar Summit São Paulo. Source: https://github.com/salazarsebas/stellar-agentgate
+- [Quasar](https://github.com/salazarsebas/Quasar): A declarative scripting language that compiles to Soroban contract invocations, handling XDR encoding, ABI type checking, and transaction assembly.
+- [PromptOS](https://github.com/salazarsebas/promptos): An LLM cost-efficiency stack: a codebase auditor that estimates spend, a caching and prompt-compression SDK, and a router that picks the model tier by request complexity.
+- [zk-visual](https://www.learn-zk.com): Zero-knowledge circuits as step-by-step animation: constraint satisfaction and witness propagation you can pause, rewind, and inspect. Source: https://github.com/salazarsebas/zk-visual
+- [StellarView](https://stellarview.acachete.xyz): Block-level inspection of the Stellar network. Source: https://github.com/StellarViewOrg/stellarview-explorer
+- [Faucet](https://faucet-stellar.acachete.xyz): Deterministic testnet funding for Stellar developers. Source: https://github.com/salazarsebas/acachete-faucet
 
-## Projects
+## With partners
 
-### Faucet
-- **Status:** Active
-- **Category:** Protocol Utility
-- **Description:** Deterministic testnet funding utility for Stellar developers. Provides reliable, reproducible access to testnet XLM for development and testing workflows.
-- **Live:** https://faucet-stellar.acachete.xyz/
-- **Repo:** https://github.com/salazarsebas/acachete-faucet
-- **Stack:** Stellar SDK, TypeScript, Next.js
+- [Writz Protocol](https://www.writz.xyz): Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, with no bridge, custodian, or wrapped token. Positions stay private through Groth16 proofs generated in the browser. Recognition: 1st Place, Stellar Pulso Hackathon. Source: https://github.com/WritzProtocol/writz
+- [Zylith](https://starknet.zylith.xyz): A privacy-native concentrated liquidity market maker for Bitcoin on Starknet. Swaps, mints, and burns are shielded by default and verified on-chain. Recognition: 5th Place, Privacy Track, RE{DEFINE} · Solana Latam Labs. Source: https://github.com/salazarsebas/zylith
+- [Revolutionary Farmers](https://github.com/Crypto-Jaguars): An agricultural marketplace that gives farmers escrow-backed trust in their sales, reducing dependence on intermediaries. Recognition: Winner, ETH Pura Vida.
 
-### Stellar Explorer
-- **Status:** Active
-- **Category:** Protocol Utility
-- **Description:** Block-level inspection tool for Stellar network analysis. Enables deep inspection of transactions, accounts, and operations on the Stellar network.
-- **Live:** https://stellar-explorer.acachete.xyz/en
-- **Repo:** https://github.com/salazarsebas/stellar-explorer
-- **Stack:** Stellar Horizon API, React, TypeScript
+## Record
 
-### Akkuea
-- **Status:** In Progress
-- **Category:** Flagship / Real-World Asset Infrastructure
-- **Description:** Real-world asset infrastructure built on Stellar. A platform for tokenizing and managing real-world assets using Soroban smart contracts and DeFi primitives.
-- **Repo:** https://github.com/akkuea/akkuea
-- **Stack:** Stellar, Soroban, DeFi, RWA
-
-### PromptOS
-- **Status:** Experimental
-- **Category:** AI Infrastructure
-- **Description:** AI infrastructure efficiency stack described as "the Datadog of AI". An observability and efficiency layer for AI systems and LLM pipelines.
-- **Repo:** https://github.com/salazarsebas/PromptOS
-- **Stack:** AI/ML, Observability, TypeScript
-
-## What is Acachete Labs?
-
-Acachete Labs answers the question: who builds the plumbing that makes Stellar useful? The lab fills gaps in developer tooling, infrastructure, and protocol-level utilities that the ecosystem needs but rarely prioritizes. Each project is designed to be durable, composable, and production-grade.
+- 2026: Stellar Community Fund Award, Round 44 (LumenWipe)
+- 2026: 1st Place, Stellar Pulso Hackathon (Writz Protocol)
+- 2026: Instaward (Writz Protocol)
+- 2026: 2nd Place, CLI Plugins for Agents bounty (stellar-agentgate, Stellar Summit São Paulo)
+- 2026: Selected, Solana Latam Labs Program (Zylith, with WayLearn and Solana Foundation)
+- 2026: 5th Place, Privacy Track, RE{DEFINE} (Zylith, Starknet Foundation)
+- 2025: Stellar Fellow (OnlyDust)
+- 2024: Winner, ETH Pura Vida Hackathon (Revolutionary Farmers)
 
 ## Contact
 
-GitHub: https://github.com/salazarsebas
-Website: https://acachete.xyz
+- Email: sebastian.salazar.solano@gmail.com
+- GitHub: https://github.com/salazarsebas
+- LinkedIn: https://www.linkedin.com/in/sebastian-salazar-solano/
+- X: https://x.com/salazarsebas_cr
