@@ -4,11 +4,11 @@ import { join } from "node:path";
 
 const FONT_DIR = join(process.cwd(), "src/assets/fonts");
 
-const PAPER = "#f2efe7";
-const INK = "#17150f";
+const PAPER = "#0c0b09";
+const INK = "#ece7da";
 const INK3 = "#7a7466";
-const RULE = "#d3cdbe";
-const MARK = "#b3361c";
+const RULE = "#2a2720";
+const MARK = "#e0603f";
 
 const HEADLINE = "Open-source infrastructure for the problems that don’t have good tooling yet.";
 const META = "ACACHETE LABS · SOFTWARE LABORATORY · CARTAGO, COSTA RICA";

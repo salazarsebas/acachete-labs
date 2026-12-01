@@ -4,7 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { founder, labWork, SITE_URL } from "@/data/site";
 import "./globals.css";
 
-const serif = localFont({
+const newsreader = localFont({
   variable: "--font-newsreader",
   display: "swap",
   src: [
@@ -13,7 +13,7 @@ const serif = localFont({
   ],
 });
 
-const sans = localFont({
+const plexSans = localFont({
   variable: "--font-plex-sans",
   display: "swap",
   src: [
@@ -22,7 +22,7 @@ const sans = localFont({
   ],
 });
 
-const mono = localFont({
+const plexMono = localFont({
   variable: "--font-plex-mono",
   display: "swap",
   src: [
@@ -36,10 +36,7 @@ const DESCRIPTION =
   "An open-source software laboratory in Costa Rica building infrastructure for blockchain, zero-knowledge cryptography, and AI. Home of LumenWipe, Akkuea, Cougr, and stellar-zk.";
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f2efe7" },
-    { media: "(prefers-color-scheme: dark)", color: "#11100c" },
-  ],
+  themeColor: "#0c0b09",
 };
 
 export const metadata: Metadata = {
@@ -123,7 +120,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${plexSans.variable} ${plexMono.variable}`}>
       <body className="bg-paper font-sans text-ink">
         <script
           type="application/ld+json"

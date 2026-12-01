@@ -2,32 +2,19 @@
 
 /*
  * Acachete Labs identity
- * Paper, ink, and one mark of achiote red. Hairline rules instead of boxes.
+ * Night paper, warm ink, and one mark of achiote red. Hairline rules instead of boxes.
  * Serif for voice, sans for reading, mono for the record.
  */
 
 :root {
-  --paper: #f2efe7;
-  --paper-2: #e9e5da;
-  --ink: #17150f;
-  --ink-2: #4a463d;
+  --paper: #0c0b09;
+  --paper-2: #15130f;
+  --ink: #ece7da;
+  --ink-2: #aaa395;
   --ink-3: #7a7466;
-  --rule: #d3cdbe;
-  --mark: #b3361c;
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #11100c;
-    --paper-2: #1a1813;
-    --ink: #ece7da;
-    --ink-2: #b9b3a4;
-    --ink-3: #847e70;
-    --rule: #2e2b23;
-    --mark: #e0603f;
-    color-scheme: dark;
-  }
+  --rule: #2a2720;
+  --mark: #e0603f;
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -112,19 +99,30 @@ body {
   width: 100%;
 }
 
-/* One quiet entrance, no gate. */
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
+/* Scroll cue: a drop of ink running down a hairline. */
+.scroll-cue::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -40%;
+  width: 1px;
+  height: 40%;
+  background: var(--ink);
+  animation: cue 2.2s cubic-bezier(0.6, 0, 0.2, 1) infinite;
+}
+@keyframes cue {
   to {
-    opacity: 1;
-    transform: none;
+    top: 100%;
   }
 }
-.rise {
-  animation: rise 900ms cubic-bezier(0.2, 0.7, 0.1, 1) both;
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

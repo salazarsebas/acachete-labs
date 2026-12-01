@@ -11,10 +11,10 @@ export const founder = {
 
 /** Checked against GitHub and crates.io on 2026-11-30. */
 export const figures = [
-  { value: "530+", label: "Forks across Akkuea and Cougr" },
-  { value: "380+", label: "Open-source contributors" },
-  { value: "2,100+", label: "Downloads of cougr-core" },
-  { value: "3", label: "Hackathon prizes" },
+  { n: 530, suffix: "+", label: "Forks across Akkuea and Cougr" },
+  { n: 380, suffix: "+", label: "Open-source contributors" },
+  { n: 2100, suffix: "+", label: "Downloads of cougr-core" },
+  { n: 3, suffix: "", label: "Hackathon prizes" },
 ];
 
 export type Work = {
@@ -33,7 +33,7 @@ export const labWork: Work[] = [
     name: "LumenWipe",
     summary:
       "Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO. Every transaction is signed in the browser.",
-    domain: "Developer tooling",
+    domain: "Co-founder · Developer tooling",
     stack: ["Next.js", "Stellar SDK", "SEP-43"],
     recognition: "Stellar Community Fund, Round 44",
     live: "https://lumenwipe.com",
@@ -161,3 +161,16 @@ export const record = [
   { year: "2025", title: "Stellar Fellow", detail: "OnlyDust" },
   { year: "2024", title: "Winner, ETH Pura Vida Hackathon", detail: "Revolutionary Farmers" },
 ];
+
+/** Projects that get a full-screen chapter, in order. The particle field draws each chapter's number. */
+export const chapterOrder = [
+  { name: "LumenWipe", word: "ch1" },
+  { name: "Writz Protocol", word: "ch2" },
+  { name: "Akkuea", word: "ch3" },
+  { name: "Cougr", word: "ch4" },
+  { name: "stellar-zk", word: "ch5" },
+];
+
+const all = [...labWork, ...partnerWork];
+export const chapters = chapterOrder.map((c) => ({ ...c, work: all.find((w) => w.name === c.name)! }));
+export const indexWork = all.filter((w) => !chapterOrder.some((c) => c.name === w.name));
