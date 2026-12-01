@@ -1,81 +1,48 @@
-<p align="center">
-  <img src="public/AcacheteLabs.png" alt="Acachete Labs" width="80" />
-</p>
+# Acachete Labs
 
-<h1 align="center">Acachete Labs</h1>
+Source for [acachete.xyz](https://acachete.xyz), the site of Acachete Labs, an open-source
+software laboratory in Cartago, Costa Rica.
 
-<p align="center">
-  A research-grade software laboratory.<br/>
-  Protocol utilities, real-world asset infrastructure, and AI systems.
-</p>
+## Identity
 
-<p align="center">
-  <a href="#projects">Projects</a> ·
-  <a href="#tech-stack">Tech Stack</a> ·
-  <a href="#getting-started">Getting Started</a>
-</p>
+Night paper, warm ink, and one mark of achiote red. Hairline rules instead of boxes or cards.
 
----
+| Token | Value | Use |
+|---|---|---|
+| `paper` | `#0c0b09` | Background |
+| `ink` | `#ece7da` | Text, particles |
+| `ink-2` / `ink-3` | `#aaa395` / `#7a7466` | Body, metadata |
+| `rule` | `#2a2720` | Dividers |
+| `mark` | `#e0603f` | Recognition, wordmark, email, 6% of particles |
 
-## Projects
+Type: Newsreader for voice, IBM Plex Sans for reading, IBM Plex Mono for the record. Fonts
+are self-hosted in `src/assets/fonts` (SIL Open Font License).
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| [Faucet](https://faucet-stellar.acachete.xyz/) | Deterministic testnet funding utility for Stellar developers | Active |
-| [Explorer](https://stellar-explorer.acachete.xyz/en) | Block-level inspection tool for Stellar network analysis | Active |
-| [Akkuea](https://github.com/akkuea/akkuea) | Real-world asset infrastructure on Stellar | In Progress |
-| [PromptOS](https://github.com/salazarsebas/PromptOS) | AI infrastructure efficiency stack | Experimental |
+## Motion
 
-## Tech Stack
+- `src/components/ParticleField.tsx`: a fixed WebGL2 field of ink particles. Each section
+  sets a scene with `data-scene`; the particles spring into that scene's word (the lab's
+  name, a chapter number, the sign-off) or drift as dust. They part around the cursor.
+- `src/components/Motion.tsx`: Lenis smooth scroll and GSAP ScrollTrigger, driven by data
+  attributes (`data-words`, `data-rise`, `data-fade`, `data-count`) so the page stays
+  server-rendered.
+- No intro gate. With `prefers-reduced-motion`, particles render once per scene and nothing
+  animates.
 
-- **Framework** — Next.js 16 (App Router, Turbopack)
-- **Runtime** — Bun
-- **Language** — TypeScript (strict mode)
-- **Styling** — Tailwind CSS 4
-- **Animation** — GSAP + Motion (Framer Motion)
-- **Analytics** — Vercel Analytics
-- **Font** — Geist Sans / Geist Mono
+## Content
 
-## Getting Started
+All copy and numbers live in `src/data/site.ts`. `public/llms.txt` mirrors it for agents.
+Metrics come from the public repositories; update the date comment when you refresh them.
+
+## Brand assets
+
+- `/opengraph-image`: 1200×630 social card.
+- `/brand/x-header`: 1500×500 X profile header. Content sits right of the avatar overlap.
+
+## Development
 
 ```bash
-# Install dependencies
 bun install
-
-# Development server
-bun dev
-
-# Type check
-bun run typecheck
-
-# Lint
-bun run lint
-
-# Production build
-bun run build
-
-# Full check (lint + typecheck + build)
-bun run check
+bun run dev
+bun run check   # lint, typecheck, build
 ```
-
-Open [http://localhost:3000](http://localhost:3000) to view the application.
-
-## Project Structure
-
-```
-src/
-├── app/            # Next.js App Router (layout, page, styles)
-├── components/
-│   ├── intro/      # Intro animation (door, letter reveal, scan)
-│   ├── hub/        # Project modules and orchestrator
-│   ├── decorative/ # Ambient visuals (grid, particles, waveform)
-│   └── ui/         # Shared UI components
-├── hooks/          # Custom React hooks
-├── lib/            # Animation constants, GSAP config, utilities
-├── data/           # Project data
-└── types/          # TypeScript type definitions
-```
-
-## License
-
-MIT
