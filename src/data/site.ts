@@ -32,7 +32,7 @@ export const labWork: Work[] = [
   {
     name: "LumenWipe",
     summary:
-      "Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO. Every transaction is signed in the browser.",
+      "Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, and Phoenix. Every transaction is signed in the browser.",
     domain: "Co-founder · Developer tooling",
     stack: ["Next.js", "Stellar SDK", "SEP-43"],
     recognition: "Stellar Community Fund, Round 44",
@@ -123,10 +123,10 @@ export const partnerWork: Work[] = [
   {
     name: "Writz Protocol",
     summary:
-      "Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, with no bridge, custodian, or wrapped token. Positions stay private through Groth16 proofs generated in the browser.",
-    domain: "Co-founder",
-    stack: ["Soroban", "Circom", "Bitcoin SPV"],
-    recognition: "1st Place, Stellar Pulso Hackathon",
+      "Bitcoin lending on Stellar. Lock native BTC on Bitcoin, verified through Bitcoin SPV, and borrow USDC on Stellar, with no bridge, custodian, or wrapped token.",
+    domain: "Co-founder · Protocol Engineering Lead",
+    stack: ["Soroban", "Rust", "Bitcoin SPV"],
+    recognition: "1st Place, Stellar Pulso Hackathon · Two Instawards",
     live: "https://www.writz.xyz",
     source: "https://github.com/WritzProtocol/writz",
   },
@@ -154,7 +154,8 @@ export const partnerWork: Work[] = [
 export const record = [
   { year: "2026", title: "Stellar Community Fund Award, Round 44", detail: "LumenWipe" },
   { year: "2026", title: "1st Place, Stellar Pulso Hackathon", detail: "Writz Protocol" },
-  { year: "2026", title: "Instaward", detail: "Writz Protocol" },
+  { year: "2026", title: "Instaward #2", detail: "Writz Protocol" },
+  { year: "2026", title: "Instaward #1", detail: "Writz Protocol" },
   { year: "2026", title: "2nd Place, CLI Plugins for Agents bounty", detail: "stellar-agentgate, Stellar Summit São Paulo" },
   { year: "2026", title: "Selected, Solana Latam Labs Program", detail: "Zylith, with WayLearn and Solana Foundation" },
   { year: "2026", title: "5th Place, Privacy Track, RE{DEFINE}", detail: "Zylith, Starknet Foundation" },
