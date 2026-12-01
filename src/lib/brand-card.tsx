@@ -21,7 +21,40 @@ export async function brandCard(width: number, height: number, variant: "og" | "
     readFile(join(FONT_DIR, "ibm-plex-mono-latin-400-normal.woff")),
   ]);
   const isHeader = variant === "header";
-  const pad = isHeader ? 72 : 72;
+  const pad = 72;
+  const fonts = [
+    { name: "Newsreader", data: serif, style: "normal" as const, weight: 400 as const },
+    { name: "Plex Mono", data: mono, style: "normal" as const, weight: 400 as const },
+  ];
+
+  if (isHeader) {
+    // Two lines, nothing else. Centered slightly right so the avatar never covers it.
+    return new ImageResponse(
+      (
+        <div
+          style={{
+            width: "100%",
+            height: "100%",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            background: PAPER,
+            paddingLeft: 180,
+          }}
+        >
+          <div style={{ display: "flex", fontFamily: "Newsreader", fontSize: 92, letterSpacing: -2.5, color: INK }}>
+            Open-source infrastructure
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: 14, marginTop: 26 }}>
+            <div style={{ width: 9, height: 9, background: MARK }} />
+            <div style={{ fontFamily: "Plex Mono", fontSize: 24, letterSpacing: 2, color: INK3 }}>acachete.xyz</div>
+          </div>
+        </div>
+      ),
+      { width, height, fonts },
+    );
+  }
 
   return new ImageResponse(
     (
