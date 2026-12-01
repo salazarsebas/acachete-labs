@@ -123,9 +123,9 @@ export const partnerWork: Work[] = [
   {
     name: "Writz Protocol",
     summary:
-      "Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, with no bridge, custodian, or wrapped token. Positions stay private through Groth16 proofs generated in the browser.",
-    domain: "Co-founder",
-    stack: ["Soroban", "Circom", "Bitcoin SPV"],
+      "Bitcoin lending on Stellar. Lock native BTC on Bitcoin, verified through Bitcoin SPV, and borrow USDC on Stellar, with no bridge, custodian, or wrapped token.",
+    domain: "Co-founder · Protocol Engineering Lead",
+    stack: ["Soroban", "Rust", "Bitcoin SPV"],
     recognition: "1st Place, Stellar Pulso Hackathon · Two Instawards",
     live: "https://www.writz.xyz",
     source: "https://github.com/WritzProtocol/writz",
