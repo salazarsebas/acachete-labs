@@ -6,7 +6,7 @@ All projects are open source. Metrics come from the public repositories (checked
 
 ## Lab projects
 
-- [LumenWipe](https://lumenwipe.com): Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, Phoenix, and FxDAO. Every transaction is signed in the browser. Recognition: Stellar Community Fund, Round 44. Source: https://github.com/LumenWipe/lumenwipe
+- [LumenWipe](https://lumenwipe.com): Closes a Stellar account and recovers the XLM locked in its reserves. Unwinds trustlines, offers, signers, and DeFi positions across Blend, Aquarius, Soroswap, and Phoenix. Every transaction is signed in the browser. Recognition: Stellar Community Fund, Round 44. Source: https://github.com/LumenWipe/lumenwipe
 - [Akkuea](https://github.com/akkuea/akkuea): Real-world asset infrastructure on Stellar: fractional property tokenization, real-estate-collateralized borrowing, and KYC/AML enforced at the contract layer. 370+ forks · 300+ contributors · funded through Drips.
 - [Cougr](https://salazarsebas.github.io/cougr/): An entity-component-system framework for fully on-chain games, with zero-knowledge proof flows, commit-reveal, and account abstraction. 150+ forks · 100+ contributors · 2,100+ crate downloads. Source: https://github.com/salazarsebas/cougr
 - [stellar-zk](https://github.com/stellar-zk/stellar-zk): One CLI for zero-knowledge on Soroban: Groth16, UltraHonk, and RISC Zero on Protocol 25's native BN254 host functions, from circuit compilation to on-chain verification.
@@ -19,7 +19,7 @@ All projects are open source. Metrics come from the public repositories (checked
 
 ## With partners
 
-- [Writz Protocol](https://www.writz.xyz): Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, with no bridge, custodian, or wrapped token. Positions stay private through Groth16 proofs generated in the browser. Recognition: 1st Place, Stellar Pulso Hackathon. Source: https://github.com/WritzProtocol/writz
+- [Writz Protocol](https://www.writz.xyz): Trustless Bitcoin lending on Stellar. Real BTC collateral verified through Bitcoin SPV, with no bridge, custodian, or wrapped token. Positions stay private through Groth16 proofs generated in the browser. Recognition: 1st Place, Stellar Pulso Hackathon · Two Instawards. Source: https://github.com/WritzProtocol/writz
 - [Zylith](https://starknet.zylith.xyz): A privacy-native concentrated liquidity market maker for Bitcoin on Starknet. Swaps, mints, and burns are shielded by default and verified on-chain. Recognition: 5th Place, Privacy Track, RE{DEFINE} · Solana Latam Labs. Source: https://github.com/salazarsebas/zylith
 - [Revolutionary Farmers](https://github.com/Crypto-Jaguars): An agricultural marketplace that gives farmers escrow-backed trust in their sales, reducing dependence on intermediaries. Recognition: Winner, ETH Pura Vida.
 
@@ -27,7 +27,8 @@ All projects are open source. Metrics come from the public repositories (checked
 
 - 2026: Stellar Community Fund Award, Round 44 (LumenWipe)
 - 2026: 1st Place, Stellar Pulso Hackathon (Writz Protocol)
-- 2026: Instaward (Writz Protocol)
+- 2026: Instaward #2 (Writz Protocol)
+- 2026: Instaward #1 (Writz Protocol)
 - 2026: 2nd Place, CLI Plugins for Agents bounty (stellar-agentgate, Stellar Summit São Paulo)
 - 2026: Selected, Solana Latam Labs Program (Zylith, with WayLearn and Solana Foundation)
 - 2026: 5th Place, Privacy Track, RE{DEFINE} (Zylith, Starknet Foundation)
