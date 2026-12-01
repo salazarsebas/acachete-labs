@@ -1,87 +1,79 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
+import { founder, labWork, SITE_URL } from "@/data/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const newsreader = localFont({
+  variable: "--font-newsreader",
+  display: "swap",
+  src: [
+    { path: "../assets/fonts/newsreader-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../assets/fonts/newsreader-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const plexSans = localFont({
+  variable: "--font-plex-sans",
+  display: "swap",
+  src: [
+    { path: "../assets/fonts/ibm-plex-sans-latin-400-normal.woff2", weight: "400" },
+    { path: "../assets/fonts/ibm-plex-sans-latin-500-normal.woff2", weight: "500" },
+  ],
 });
 
-const SITE_URL = "https://acachete.xyz";
-const SITE_NAME = "Acachete Labs";
+const plexMono = localFont({
+  variable: "--font-plex-mono",
+  display: "swap",
+  src: [
+    { path: "../assets/fonts/ibm-plex-mono-latin-400-normal.woff2", weight: "400" },
+    { path: "../assets/fonts/ibm-plex-mono-latin-500-normal.woff2", weight: "500" },
+  ],
+});
+
+const TITLE = "Acachete Labs";
 const DESCRIPTION =
-  "Acachete Labs is a research-grade software laboratory building protocol utilities, real-world asset infrastructure, and AI systems on Stellar and beyond.";
+  "An open-source software laboratory in Costa Rica building infrastructure for blockchain, zero-knowledge cryptography, and AI. Home of LumenWipe, Akkuea, Cougr, and stellar-zk.";
+
+export const viewport: Viewport = {
+  themeColor: "#0c0b09",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: "Acachete Labs | Software Laboratory",
-    template: "%s | Acachete Labs",
-  },
+  title: { default: TITLE, template: "%s · Acachete Labs" },
   description: DESCRIPTION,
-  icons: {
-    icon: "/AcacheteLabs.png",
-    apple: "/AcacheteLabs.png",
-  },
-  alternates: {
-    canonical: SITE_URL,
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-snippet": -1,
-      "max-image-preview": "large",
-    },
-  },
+  alternates: { canonical: SITE_URL },
+  robots: { index: true, follow: true },
   keywords: [
     "Acachete Labs",
-    "Acachete",
-    "software laboratory",
-    "Stellar",
-    "Stellar blockchain",
-    "protocol utilities",
-    "real-world asset infrastructure",
-    "RWA infrastructure",
-    "AI systems",
-    "Soroban",
-    "DeFi",
-    "PromptOS",
-    "Akkuea",
     "Sebastián Salazar",
+    "Stellar",
+    "Soroban",
+    "zero-knowledge",
+    "real-world assets",
+    "developer tooling",
+    "open source",
+    "LumenWipe",
+    "Akkuea",
+    "Cougr",
+    "stellar-zk",
   ],
-  authors: [{ name: "Sebastián Salazar", url: "https://github.com/salazarsebas" }],
-  creator: "Sebastián Salazar",
+  authors: [{ name: founder.name, url: founder.github }],
+  creator: founder.name,
   openGraph: {
-    title: "Acachete Labs | Software Laboratory",
-    siteName: SITE_NAME,
+    title: TITLE,
+    siteName: TITLE,
     description: DESCRIPTION,
     type: "website",
     url: SITE_URL,
-    images: [
-      {
-        url: "/AcacheteLabs.png",
-        width: 512,
-        height: 512,
-        alt: "Acachete Labs",
-      },
-    ],
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Acachete Labs | Software Laboratory",
+    title: TITLE,
     description: DESCRIPTION,
-    images: ["/AcacheteLabs.png"],
-    creator: "@salazarsebas",
+    creator: "@salazarsebas_cr",
   },
 };
 
@@ -92,91 +84,48 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: "Acachete Labs",
-      alternateName: "Acachete",
       url: SITE_URL,
-      logo: `${SITE_URL}/AcacheteLabs.png`,
-      description:
-        "A research-grade software laboratory building protocol utilities, real-world asset infrastructure, and AI systems on Stellar and beyond.",
-      foundingDate: "2024",
-      knowsAbout: [
-        "Stellar blockchain",
-        "Protocol utilities",
-        "Real-world asset tokenization",
-        "Artificial intelligence",
-        "DeFi infrastructure",
-        "Soroban smart contracts",
-      ],
-      sameAs: [
-        "https://github.com/salazarsebas",
-        "https://github.com/akkuea",
-      ],
-      member: {
-        "@type": "Person",
-        "@id": `${SITE_URL}/#founder`,
-        name: "Sebastián Salazar",
-        url: "https://github.com/salazarsebas",
-        jobTitle: "Founder",
-        worksFor: { "@id": `${SITE_URL}/#organization` },
-      },
+      logo: `${SITE_URL}/icon.svg`,
+      description: DESCRIPTION,
+      foundingDate: "2025",
+      address: { "@type": "PostalAddress", addressLocality: "Cartago", addressCountry: "CR" },
+      sameAs: [founder.github],
+      founder: { "@id": `${SITE_URL}/#founder` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#founder`,
+      name: founder.name,
+      jobTitle: "Founder",
+      worksFor: { "@id": `${SITE_URL}/#organization` },
+      sameAs: [founder.github, founder.linkedin, founder.x],
     },
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "Acachete Labs",
+      name: TITLE,
       url: SITE_URL,
       publisher: { "@id": `${SITE_URL}/#organization` },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: `${SITE_URL}/?q={search_term_string}`,
-        "query-input": "required name=search_term_string",
-      },
     },
-    {
-      "@type": "WebPage",
-      "@id": `${SITE_URL}/#webpage`,
-      url: SITE_URL,
-      name: "Acachete Labs | Software Laboratory",
-      description:
-        "Research-grade software laboratory. Protocol utilities, real-world asset infrastructure, and AI systems.",
-      isPartOf: { "@id": `${SITE_URL}/#website` },
-      about: { "@id": `${SITE_URL}/#organization` },
-    },
-    {
-      "@type": "SoftwareApplication",
-      name: "Faucet | Stellar Testnet Funding",
-      applicationCategory: "DeveloperApplication",
-      url: "https://faucet-stellar.acachete.xyz/",
-      description:
-        "Deterministic testnet funding utility for Stellar developers.",
+    ...labWork.map((w) => ({
+      "@type": "SoftwareSourceCode",
+      name: w.name,
+      description: w.summary,
+      codeRepository: w.source,
+      ...(w.live ? { url: w.live } : {}),
       author: { "@id": `${SITE_URL}/#organization` },
-      operatingSystem: "Web",
-    },
-    {
-      "@type": "SoftwareApplication",
-      name: "Stellar Explorer",
-      applicationCategory: "DeveloperApplication",
-      url: "https://stellar-explorer.acachete.xyz/en",
-      description: "Block-level inspection tool for Stellar network analysis.",
-      author: { "@id": `${SITE_URL}/#organization` },
-      operatingSystem: "Web",
-    },
+    })),
   ],
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <head>
+    <html lang="en" className={`${newsreader.variable} ${plexSans.variable} ${plexMono.variable}`}>
+      <body className="bg-paper font-sans text-ink">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-      </head>
-      <body className="bg-surface font-sans antialiased">
         {children}
         <Analytics />
       </body>
