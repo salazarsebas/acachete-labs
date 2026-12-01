@@ -15,6 +15,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "anthropic-ai", allow: "/" },
       { userAgent: "Googlebot", allow: "/" },
     ],
-    sitemap: "https://acachete.xyz/sitemap.xml",
+    sitemap: "https://www.acachete.xyz/sitemap.xml",
   };
 }

@@ -15,12 +15,13 @@ const META = "ACACHETE LABS · SOFTWARE LABORATORY · CARTAGO, COSTA RICA";
 const TOPICS = "BLOCKCHAIN · ZERO-KNOWLEDGE · AI INFRASTRUCTURE";
 
 /** Shared renderer for the social card (1200x630) and the X header (1500x500). */
-export async function brandCard(width: number, height: number, variant: "og" | "header") {
+export async function brandCard(width: number, height: number, variant: "og" | "header" | "linkedin") {
   const [serif, mono] = await Promise.all([
     readFile(join(FONT_DIR, "newsreader-latin-400-normal.woff")),
     readFile(join(FONT_DIR, "ibm-plex-mono-latin-400-normal.woff")),
   ]);
-  const isHeader = variant === "header";
+  const isHeader = variant === "header" || variant === "linkedin";
+  const avatarClearance = variant === "linkedin" ? 420 : 180;
   const pad = 72;
   const fonts = [
     { name: "Newsreader", data: serif, style: "normal" as const, weight: 400 as const },
@@ -40,10 +41,10 @@ export async function brandCard(width: number, height: number, variant: "og" | "
             alignItems: "center",
             justifyContent: "center",
             background: PAPER,
-            paddingLeft: 180,
+            paddingLeft: avatarClearance,
           }}
         >
-          <div style={{ display: "flex", fontFamily: "Newsreader", fontSize: 92, letterSpacing: -2.5, color: INK }}>
+          <div style={{ display: "flex", fontFamily: "Newsreader", fontSize: variant === "linkedin" ? 76 : 92, letterSpacing: -2.5, color: INK }}>
             Open-source infrastructure
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 14, marginTop: 26 }}>

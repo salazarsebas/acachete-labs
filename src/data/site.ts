@@ -1,4 +1,4 @@
-export const SITE_URL = "https://acachete.xyz";
+export const SITE_URL = "https://www.acachete.xyz";
 
 export const founder = {
   name: "Sebastián Salazar",
@@ -103,9 +103,10 @@ export const labWork: Work[] = [
   },
   {
     name: "StellarView",
-    summary: "Block-level inspection of the Stellar network.",
-    domain: "Developer tooling",
-    stack: ["React", "Horizon"],
+    summary:
+      "An open-source explorer suite for Stellar: a web explorer for ledgers, transactions, accounts, assets, and Soroban contracts, plus an indexer, a terminal explorer, and docs.",
+    domain: "Co-founder · Developer tooling",
+    stack: ["Next.js", "Go", "Bubble Tea"],
     live: "https://stellarview.acachete.xyz",
     source: "https://github.com/StellarViewOrg/stellarview-explorer",
   },

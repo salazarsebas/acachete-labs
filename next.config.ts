@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/opengraph-image": ["./src/assets/fonts/*.woff"],
     "/brand/x-header": ["./src/assets/fonts/*.woff"],
+    "/brand/linkedin-banner": ["./src/assets/fonts/*.woff"],
   },
 };
 

@@ -14,7 +14,7 @@ All projects are open source. Metrics come from the public repositories (checked
 - [Quasar](https://github.com/salazarsebas/Quasar): A declarative scripting language that compiles to Soroban contract invocations, handling XDR encoding, ABI type checking, and transaction assembly.
 - [PromptOS](https://github.com/salazarsebas/promptos): An LLM cost-efficiency stack: a codebase auditor that estimates spend, a caching and prompt-compression SDK, and a router that picks the model tier by request complexity.
 - [zk-visual](https://www.learn-zk.com): Zero-knowledge circuits as step-by-step animation: constraint satisfaction and witness propagation you can pause, rewind, and inspect. Source: https://github.com/salazarsebas/zk-visual
-- [StellarView](https://stellarview.acachete.xyz): Block-level inspection of the Stellar network. Source: https://github.com/StellarViewOrg/stellarview-explorer
+- [StellarView](https://stellarview.acachete.xyz): An open-source explorer suite for Stellar: a web explorer for ledgers, transactions, accounts, assets, and Soroban contracts, plus an indexer, a terminal explorer, and docs. Source: https://github.com/StellarViewOrg/stellarview-explorer
 - [Faucet](https://faucet-stellar.acachete.xyz): Deterministic testnet funding for Stellar developers. Source: https://github.com/salazarsebas/acachete-faucet
 
 ## With partners

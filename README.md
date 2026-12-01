@@ -38,6 +38,7 @@ Metrics come from the public repositories; update the date comment when you refr
 
 - `/opengraph-image`: 1200×630 social card.
 - `/brand/x-header`: 1500×500 X profile header. Content sits right of the avatar overlap.
+- `/brand/linkedin-banner`: 1584×396 LinkedIn banner, same layout with more avatar clearance.
 
 ## Development
 
